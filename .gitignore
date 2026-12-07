@@ -1,0 +1,31 @@
+# Make builds, simulations, and the generated Vivado project
+/build/
+*.vvp
+*.vcd
+*.fst
+*.wdb
+
+# Vivado and XSim can also write these beside the project when run interactively.
+.Xil/
+xsim.dir/
+vivado*.jou
+vivado*.log
+vivado*.str
+webtalk*.jou
+webtalk*.log
+xvlog.log
+xvlog.pb
+xelab.log
+xelab.pb
+xsim*.jou
+xsim*.log
+
+# Python environments used for optional firmware and trace regeneration
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local desktop files
+.DS_Store
+Thumbs.db
+Desktop.ini

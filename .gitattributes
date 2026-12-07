@@ -1,0 +1,2 @@
+# Use consistent text line endings on Linux and Windows checkouts.
+* text=auto eol=lf

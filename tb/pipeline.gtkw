@@ -1,0 +1,33 @@
+[*] Five-stage pipeline, hazards and retirement
+[timestart] 0
+@28
+tb_core.clk
+tb_core.reset
+@22
+tb_core.soc.dut.if_pc[31:0]
+@28
+tb_core.soc.dut.id_valid
+@22
+tb_core.soc.dut.id_pc[31:0]
+tb_core.soc.dut.id_insn[31:0]
+@28
+tb_core.soc.dut.ex_valid
+@22
+tb_core.soc.dut.ex_pc[31:0]
+tb_core.soc.dut.src1[31:0]
+tb_core.soc.dut.src2[31:0]
+@28
+tb_core.soc.dut.mem_valid
+@22
+tb_core.soc.dut.mem_pc[31:0]
+@28
+tb_core.soc.dut.wb_valid
+@22
+tb_core.soc.dut.wb_pc[31:0]
+@28
+tb_core.soc.dut.load_use_stall
+tb_core.soc.dut.redirect
+tb_core.soc.dut.retire_we
+@22
+tb_core.soc.dut.wb_rd[4:0]
+tb_core.soc.dut.wb_data[31:0]
